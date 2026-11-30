@@ -1,0 +1,13 @@
+{
+  "name": "hris-root",
+  "version": "1.0.0",
+  "description": "Local Government Human Resources Information System (HRIS)",
+  "private": true,
+  "scripts": {
+    "start": "npm start --prefix mobile",
+    "mobile": "npm start --prefix mobile",
+    "android": "npm run android --prefix mobile",
+    "ios": "npm run ios --prefix mobile",
+    "web": "npm run web --prefix mobile"
+  }
+}
